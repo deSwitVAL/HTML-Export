@@ -1,4 +1,4 @@
-#Seite als HTML speichern
+Seite als HTML speichern
 
 Ein Bookmarklet, das die gerade geöffnete Webseite mit einem Klick als .html-Datei herunterlädt. Die Bilder werden dabei direkt in die Datei eingebettet, sodass sie auch ohne Internetverbindung angezeigt werden.
 
