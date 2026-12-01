@@ -13,9 +13,11 @@ Eindeutige Bildquelle: Andere Bildgrößen und Formate (srcset, <picture>) und L
 Links und Styles funktionieren weiter: Ein <base>-Eintrag mit der Original-Adresse sorgt dafür, dass relative Links und Stylesheets weiter auf die Originalseite zeigen.
 Sinnvoller Dateiname: Der Name kommt vom Seitentitel. Zeichen, die in Dateinamen nicht erlaubt sind, werden durch _ ersetzt.
 Rückmeldung bei Fehlern: Konnten Bilder nicht eingebettet werden, zeigt eine Meldung, wie viele es waren.
+
 Installation
 Blende die Lesezeichenleiste ein: Strg + Umschalt + B (Mac: Cmd + Umschalt + B).
-Leg ein neues Lesezeichen an, z. B. über den Lesezeichen-Manager (Strg + Umschalt + O) → ⋮ → Neues Lesezeichen hinzufügen.
+Leg ein neues Lesezeichen an, z. B. über den Lesezeichen-Manager (Strg + Umschalt + O), Neues Lesezeichen hinzufügen.
+
 Name: Als HTML speichern
 - Füge als URL den folgenden Code ein.
 - Speichern. Das Lesezeichen erscheint in der Lesezeichenleiste.
